@@ -5,6 +5,11 @@
     "description": "#tool"
   },
   {
+    "name": "Ionos",
+    "url": "https://www.ionos.mx/",
+    "description": "#storage"
+  },
+  {
     "name": "Udemy",
     "url": "https://www.udemy.com/",
     "description": "#learning"
