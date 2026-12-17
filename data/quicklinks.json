@@ -50,6 +50,11 @@
     "description": "#cloud files"
   },
   {
+    "name": "Correo Telmex",
+    "url": "https://micorreo.telmex.com/#/login",
+    "description": "#cloud files"
+  },
+  {
     "name": "Dropbox",
     "url": "https://www.dropbox.com/",
     "description": "#cloud files"
@@ -105,9 +110,9 @@
     "description": "#design #SaaS #visual collaboration"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "Mermaid",
+    "url": "https://mermaid.ai/",
+    "description": "#design"
   },
   {
     "name": "LinkedIn",
