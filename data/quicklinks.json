@@ -115,14 +115,24 @@
     "description": "#design"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "Paramount Plus",
+    "url": "https://www.paramountplus.com/",
+    "description": "#streaming"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "HBO max",
+    "url": "https://www.hbomax.com/auth/login",
+    "description": "#streaming"
+  },
+  {
+    "name": "Amazon Prime Video",
+    "url": "https://www.primevideo.com/",
+    "description": "#streaming"
+  },
+  {
+    "name": "Disney Plus",
+    "url": "https://www.disneyplus.com/",
+    "description": "#streaming"
   },
   {
     "name": "LinkedIn",
