@@ -75,6 +75,11 @@
     "description": "Host, run, and code Python in the cloud! #code"
   },
   {
+    "name": "Contacto Cédula Profesional",
+    "url": "https://contactocedula.sep.gob.mx/",
+    "description": "#trámites"
+  },
+  {
     "name": "Tenencia",
     "url": "https://finanzas.tamaulipas.gob.mx/pago-de-contribuciones/control-vehicular/iniciar-tramite.php",
     "description": "#pagos"
@@ -130,9 +135,9 @@
     "description": "#professional network"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "Aeroméxico Rewards",
+    "url": "https://member.aeromexicorewards.com/login/auth",
+    "description": "#rewards"
   },
   {
     "name": "Tork Job Finder",
