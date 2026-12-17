@@ -5,6 +5,21 @@
     "description": "#tool"
   },
   {
+    "name": "JSON Validator",
+    "url": "https://jsonlint.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "Ionos",
+    "url": "https://www.ionos.mx/",
+    "description": "#storage"
+  },
+  {
+    "name": "EdX Certificates & Degrees",
+    "url": "https://www.ionos.mx/",
+    "description": "#learning"
+  },
+  {
     "name": "Ionos",
     "url": "https://www.ionos.mx/",
     "description": "#storage"
@@ -115,8 +130,8 @@
     "description": "#professional network"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
+    "name": "Tork Job Finder",
+    "url": "https://platform.torc.dev/#/login",
     "description": "#professional network"
   },
   {
