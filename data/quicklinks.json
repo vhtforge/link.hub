@@ -28,10 +28,15 @@
     "name": "Udemy",
     "url": "https://www.udemy.com/",
     "description": "#learning"
-  ,
+  },
   {
     "name": "MIT Professional Education",
     "url": "https://professionalprogramsmit.com/",
+    "description": "#learning"
+  },
+  {
+    "name": "Saberes MX Free Learning",
+    "url": "https://saberes.gob.mx/cms/index.php",
     "description": "#learning"
   },
   {
@@ -120,9 +125,9 @@
     "description": "#professional network"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "Constancia de semanas cotizadas en el IMSS",
+    "url": "hhttps://www.imss.gob.mx/tramites/imss02025a",
+    "description": "#recursos"
   },
   {
     "name": "LinkedIn",
