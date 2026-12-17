@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09050b">
+  <title>PINK HUB | Personal Digital Control Center</title>
+  <style>
+    :root {
+      --bg: #09050b;
+      --panel: rgba(20, 9, 22, .88);
+      --pink: #ff4fb8;
+      --pink-soft: #ff9bd8;
+      --magenta: #c02682;
+      --line: rgba(255, 79, 184, .42);
+      --muted: #b9a2b4;
+      --white: #fff4fb;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--white);
+      background: radial-gradient(ellipse at 50% 0%, #281027 0%, #100813 38%, var(--bg) 78%);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    #matrix {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: -1; opacity: .36; pointer-events: none;
+    }
+    .page { width: min(1120px, calc(100% - 36px)); margin: 0 auto; padding: 54px 0 30px; }
+    header { text-align: center; margin-bottom: 42px; }
+    .eyebrow { color: var(--pink-soft); letter-spacing: .34em; font-size: .68rem; font-weight: 700; }
+    h1 {
+      margin: 10px 0 5px; color: var(--pink); font-size: clamp(2.6rem, 8vw, 4.8rem);
+      letter-spacing: .12em; font-weight: 800; text-shadow: 0 0 10px #ff4fb888, 0 0 30px #ff4fb855;
+    }
+    .subtitle { color: #e6b5d4; letter-spacing: .17em; font-size: .76rem; }
+    .modules { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .module {
+      background: linear-gradient(145deg, rgba(34, 14, 34, .94), rgba(12, 7, 15, .94));
+      border: 1px solid var(--line); border-radius: 15px; padding: 23px 23px 20px;
+      box-shadow: 0 0 22px rgba(255, 50, 170, .09), inset 0 0 22px rgba(255, 50, 170, .025);
+      backdrop-filter: blur(5px); min-width: 0;
+    }
+    .module-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 15px; border-bottom: 1px solid rgba(255,79,184,.25); }
+    h2 { margin: 0; color: var(--pink-soft); font-size: 1rem; letter-spacing: .12em; }
+    .count { color: var(--pink); border: 1px solid var(--line); border-radius: 30px; padding: 4px 9px; font-size: .68rem; white-space: nowrap; }
+    .search-wrap { margin: 16px 0 8px; }
+    .search {
+      width: 100%; background: rgba(5,3,8,.65); color: var(--white);
+      border: 1px solid rgba(255,79,184,.25); border-radius: 7px; padding: 10px 12px; outline: none;
+      font: inherit; font-size: .83rem;
+    }
+    .search:focus { border-color: var(--pink); box-shadow: 0 0 0 2px rgba(255,79,184,.12); }
+    .link-list { list-style: none; padding: 0; margin: 0; }
+    .link-row {
+      display: flex; align-items: center; gap: 12px; padding: 13px 3px;
+      border-bottom: 1px solid rgba(255,79,184,.13); min-width: 0;
+      transition: background .18s, padding .18s;
+    }
+    .link-row:hover { background: rgba(255,79,184,.055); padding-left: 9px; padding-right: 7px; }
+    .link-icon { color: var(--pink); font-size: 1rem; width: 20px; text-align: center; flex: 0 0 20px; }
+    .link-info { min-width: 0; flex: 1; }
+    .link-name { display: block; color: var(--white); font-weight: 650; font-size: .9rem; text-decoration: none; overflow-wrap: anywhere; }
+    .link-name:hover { color: var(--pink-soft); text-shadow: 0 0 9px #ff4fb877; }
+    .link-description { display: block; color: var(--muted); font-size: .72rem; margin-top: 4px; overflow-wrap: anywhere; }
+    .open-link { color: var(--pink-soft); text-decoration: none; font-size: .95rem; padding: 4px; }
+    .open-link:hover { color: white; }
+    .empty, .error { color: var(--muted); font-size: .82rem; padding: 22px 4px; text-align: center; }
+    .error { color: #ff9eae; }
+    footer { text-align: center; color: #bd82aa; font-size: .67rem; letter-spacing: .16em; margin-top: 34px; }
+    .status-dot { display: inline-block; width: 6px; height: 6px; background: var(--pink); border-radius: 50%; margin-right: 7px; box-shadow: 0 0 8px var(--pink); }
+    @media (max-width: 760px) {
+      .page { width: min(100% - 24px, 560px); padding-top: 38px; }
+      header { margin-bottom: 28px; }
+      .modules { grid-template-columns: 1fr; gap: 18px; }
+      .module { padding: 19px 17px 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <main class="page">
+    <header>
+      <div class="eyebrow">PERSONAL DIGITAL CONTROL CENTER</div>
+      <h1>PINK HUB</h1>
+      <div class="subtitle">YOUR SPACE · YOUR LINKS · YOUR WORLD</div>
+    </header>
+
+    <div class="modules">
+      <section class="module" aria-labelledby="websites-title">
+        <div class="module-head">
+          <h2 id="websites-title">01 / MY WEBSITES</h2>
+          <span class="count" id="websites-count">0 SITES</span>
+        </div>
+        <div class="search-wrap">
+          <input class="search" id="websites-search" type="search" placeholder="Search websites..." aria-label="Search websites">
+        </div>
+        <ul class="link-list" id="websites-list"><li class="empty">Loading websites...</li></ul>
+      </section>
+
+      <section class="module" aria-labelledby="quicklinks-title">
+        <div class="module-head">
+          <h2 id="quicklinks-title">02 / QUICK LINKS</h2>
+          <span class="count" id="quicklinks-count">0 LINKS</span>
+        </div>
+        <div class="search-wrap">
+          <input class="search" id="quicklinks-search" type="search" placeholder="Search quick links..." aria-label="Search quick links">
+        </div>
+        <ul class="link-list" id="quicklinks-list"><li class="empty">Loading quick links...</li></ul>
+      </section>
+    </div>
+
+    <footer><span class="status-dot"></span>SYSTEM ONLINE · PINK MODE ACTIVATED</footer>
+  </main>
+
+  <script>
+    const DATA_FILES = {
+      websites: "data/websites.json",
+      quicklinks: "data/quicklinks.json"
+    };
+
+    const safeUrl = (value) => {
+      try {
+        const url = new URL(value);
+        return ["http:", "https:"].includes(url.protocol) ? url.href : null;
+      } catch { return null; }
+    };
+
+    async function loadList(type) {
+      const list = document.getElementById(`${type}-list`);
+      const count = document.getElementById(`${type}-count`);
+      try {
+        const response = await fetch(`${DATA_FILES[type]}?v=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const items = await response.json();
+        if (!Array.isArray(items)) throw new Error("JSON must contain an array");
+
+        count.textContent = `${items.length} ${type === "websites" ? "SITES" : "LINKS"}`;
+        renderList(type, items);
+        document.getElementById(`${type}-search`).addEventListener("input", event => {
+          renderList(type, items, event.target.value);
+        });
+      } catch (error) {
+        console.error(`Could not load ${type}:`, error);
+        list.innerHTML = '<li class="error">Unable to load this list. Check the JSON file and try again.</li>';
+      }
+    }
+
+    function renderList(type, items, query = "") {
+      const list = document.getElementById(`${type}-list`);
+      const normalized = query.trim().toLowerCase();
+      const filtered = items.filter(item =>
+        [item.name, item.url, item.description].filter(Boolean).join(" ").toLowerCase().includes(normalized)
+      );
+
+      if (!filtered.length) {
+        list.innerHTML = `<li class="empty">${normalized ? "No matching links." : "No links added yet."}</li>`;
+        return;
+      }
+
+      list.replaceChildren();
+      filtered.forEach(item => {
+        const url = safeUrl(item.url);
+        if (!url || !item.name) return;
+
+        const row = document.createElement("li");
+        row.className = "link-row";
+
+        const icon = document.createElement("span");
+        icon.className = "link-icon";
+        icon.textContent = type === "websites" ? "◎" : "↗";
+        icon.setAttribute("aria-hidden", "true");
+
+        const info = document.createElement("div");
+        info.className = "link-info";
+
+        const name = document.createElement("a");
+        name.className = "link-name";
+        name.href = url;
+        name.target = "_blank";
+        name.rel = "noopener noreferrer";
+        name.textContent = item.name;
+
+        info.appendChild(name);
+        if (item.description) {
+          const description = document.createElement("span");
+          description.className = "link-description";
+          description.textContent = item.description;
+          info.appendChild(description);
+        }
+
+        const open = document.createElement("a");
+        open.className = "open-link";
+        open.href = url;
+        open.target = "_blank";
+        open.rel = "noopener noreferrer";
+        open.textContent = "↗";
+        open.setAttribute("aria-label", `Open ${item.name}`);
+
+        row.append(icon, info, open);
+        list.appendChild(row);
+      });
+    }
+
+    loadList("websites");
+    loadList("quicklinks");
+
+    // Pink digital rain background
+    (() => {
+      const canvas = document.getElementById("matrix");
+      const ctx = canvas.getContext("2d");
+      const chars = "アカサタナハマヤラワ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      const fontSize = 15;
+      let columns = 0;
+      let drops = [];
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(window.innerWidth * dpr);
+        canvas.height = Math.floor(window.innerHeight * dpr);
+        canvas.style.width = `${window.innerWidth}px`;
+        canvas.style.height = `${window.innerHeight}px`;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        columns = Math.ceil(window.innerWidth / fontSize);
+        drops = Array.from({ length: columns }, () => Math.random() * -80);
+      }
+
+      function draw() {
+        ctx.fillStyle = "rgba(9, 5, 11, 0.085)";
+        ctx.fillRect(0, 0, window.innerWidth, window.innerHeight);
+        ctx.font = `${fontSize}px monospace`;
+
+        for (let i = 0; i < drops.length; i++) {
+          const char = chars[Math.floor(Math.random() * chars.length)];
+          const x = i * fontSize;
+          const y = drops[i] * fontSize;
+          ctx.fillStyle = Math.random() > 0.94 ? "#ffd0ed" : (Math.random() > 0.5 ? "#ff4fb8" : "#c02682");
+          ctx.fillText(char, x, y);
+          if (y > window.innerHeight && Math.random() > 0.975) drops[i] = 0;
+          drops[i] += 0.55 + Math.random() * 0.45;
+        }
+        window.requestAnimationFrame(draw);
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+      draw();
+    })();
+  </script>
+</body>
+</html>
