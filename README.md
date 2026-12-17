@@ -1,8 +1,8 @@
-# PINK HUB
+# LINK HUB
 
 *A personal digital directory with a pink cyberpunk / Matrix-inspired interface.*
 
-PINK HUB is a static website hosted with GitHub Pages. It displays two independently managed lists:
+LINK HUB is a static website hosted with GitHub Pages. It displays two independently managed lists:
 
 - **My Websites** — personal websites and projects.
 - **Quick Links** — frequently used websites and resources.
