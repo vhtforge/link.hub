@@ -138,7 +138,7 @@
         const response = await fetch(`${DATA_FILES[type]}?v=${Date.now()}`, { cache: "no-store" });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const items = await response.json();
-        if (!Array.isArray(items)) throw new Error("JSON must contain an array");
+        if (!Array.isArray(items)) throw new Error("SYSTEM STRUCTURE ANOMALY · JSON ARRAY REQUIRED");
 
         count.textContent = `${items.length} ${type === "websites" ? "SITES" : "LINKS"}`;
         renderList(type, items);
@@ -147,7 +147,7 @@
         });
       } catch (error) {
         console.error(`Could not load ${type}:`, error);
-        list.innerHTML = '<li class="error">Unable to load this list. Check the JSON file and try again.</li>';
+        list.innerHTML = '<li class="error">GLITCH DETECTED · DATA STREAM CORRUPTED · INSPECT JSON FILE.</li>';
       }
     }
 
