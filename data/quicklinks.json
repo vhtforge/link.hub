@@ -20,6 +20,31 @@
     "description": "#cloud files"
   },
   {
+    "name": "Dropbox",
+    "url": "https://www.dropbox.com/",
+    "description": "#cloud files"
+  },
+  {
+    "name": "Proton Drive",
+    "url": "https://proton.me/drive",
+    "description": "#cloud files"
+  },
+  {
+    "name": "Cloud Storage on AWS",
+    "url": "https://aws.amazon.com/free/",
+    "description": "#cloud files"
+  },
+  {
+    "name": "Apple iCloud Drive",
+    "url": "https://www.apple.com/icloud/",
+    "description": "#cloud files"
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.pythonanywhere.com/",
+    "description": "Host, run, and code Python in the cloud! #code"
+  },
+  {
     "name": "Tenencia",
     "url": "https://finanzas.tamaulipas.gob.mx/pago-de-contribuciones/control-vehicular/iniciar-tramite.php",
     "description": "#pagos"
