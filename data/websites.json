@@ -1,12 +1,42 @@
 [
   {
-    "name": "My Portfolio",
-    "url": "https://example.com/",
-    "description": "Replace this URL with your portfolio website"
+    "name": "Digita Vault",
+    "url": "https://vhtforge.github.io/digitalvault/",
+    "description": "Digital Knowledge Archive"
   },
   {
-    "name": "Digital Vault",
-    "url": "https://example.com/",
-    "description": "Replace this URL with your digital archive"
+    "name": "My CV",
+    "url": "https://vhtforge.github.io/cv/",
+    "description": "Perfil Profesional"
+  },
+  {
+    "name": "My Falsh CV",
+    "url": "https://vhtforge.github.io/flashcv/",
+    "description": "Old Flash Dreamweaver Site"
+  },
+  {
+    "name": "iStay",
+    "url": "https://vhtforge.github.io/istay/",
+    "description": "Tu espacio para descansar en viajes para trámites o negocios"
+  },
+  {
+    "name": "ACV Site",
+    "url": "https://vhtforge.github.io/acvsite/",
+    "description": "Old School HTML & ASP.Net Site"
+  },
+  {
+    "name": "Software-Shop",
+    "url": "https://vhtforge.github.io/eshop/",
+    "description": "Old Dreamweaver e-Shop"
+  },
+  {
+    "name": "Norte Bravo",
+    "url": "https://vhtforge.github.io/nortebravo/",
+    "description": "Steakhouse Design"
+  },
+  {
+    "name": "Next",
+    "url": "https://vhtforge.github.io/istay/",
+    "description": ""
   }
 ]
