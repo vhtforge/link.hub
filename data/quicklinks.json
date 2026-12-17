@@ -20,13 +20,18 @@
     "description": "#learning"
   },
   {
-    "name": "Ionos",
-    "url": "https://www.ionos.mx/",
-    "description": "#storage"
+    "name": "Coursera",
+    "url": "https://www.coursera.org/",
+    "description": "#learning"
   },
   {
     "name": "Udemy",
     "url": "https://www.udemy.com/",
+    "description": "#learning"
+  ,
+  {
+    "name": "MIT Professional Education",
+    "url": "https://professionalprogramsmit.com/",
     "description": "#learning"
   },
   {
