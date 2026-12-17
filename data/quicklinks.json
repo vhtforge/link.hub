@@ -40,7 +40,12 @@
     "description": "#cloud files"
   },
   {
-    "name": "LinkedIn",
+    "name": "One Drive",
+    "url": "https://onedrive.live.com/login",
+    "description": "#cloud files"
+  },
+  {
+    "name": "Python Anywhere",
     "url": "https://www.pythonanywhere.com/",
     "description": "Host, run, and code Python in the cloud! #code"
   },
