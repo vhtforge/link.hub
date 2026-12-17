@@ -1,5 +1,5 @@
 [
-    {
+  {
     "name": "Public IP Address",
     "url": "https://whatismyipaddress.com/",
     "description": "#tool"
@@ -113,7 +113,7 @@
     "name": "LinkedIn",
     "url": "https://www.linkedin.com/",
     "description": "#professional network"
-  }
+  },
   {
     "name": "Udemy",
     "url": "https://www.udemy.com/",
