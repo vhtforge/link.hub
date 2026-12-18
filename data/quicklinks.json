@@ -100,6 +100,21 @@
     "description": "#salesforce"
   },
   {
+    "name": "Jira",
+    "url": "https://www.atlassian.com/",
+    "description": "#productivity"
+  },
+  {
+    "name": "Cloudflare",
+    "url": "https://www.cloudflare.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "WordPress",
+    "url": "https://wordpress.com/",
+    "description": "#tool"
+  },
+  {
     "name": "EdX Certificates & Degrees",
     "url": "https://www.ionos.mx/",
     "description": "#learning"
