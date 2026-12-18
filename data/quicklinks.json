@@ -25,7 +25,7 @@
     "description": "#tool"
   },
   {
-    "name": "Programming Cheat Sheets,
+    "name": "Programming Cheat Sheets",
     "url": "https://coddy.tech/cheat-sheets",
     "description": "#cheatsheets"
   },
@@ -112,6 +112,11 @@
   {
     "name": "WordPress",
     "url": "https://wordpress.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "TalentLMS",
+    "url": "https://www.talentlms.com/",
     "description": "#tool"
   },
   {
