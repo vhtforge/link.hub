@@ -7,7 +7,7 @@ LINK HUB is a static website hosted with GitHub Pages. It displays two independe
 - **My Websites** — personal websites and projects.
 - **Quick Links** — frequently used websites and resources.
 
-The interface features animated pink digital rain, responsive two-column layout on desktop, stacked modules on mobile, and searchable link lists.
+The interface features animated pink digital rain, responsive two-column layout on desktop, stacked modules on mobile, and searchable link lists. Panels remain stable as new links are added.
 
 ## How it works
 
@@ -57,6 +57,10 @@ pinkhub/
 4. Under **Build and deployment**, select **Deploy from a branch**.
 5. Select the `main` branch and `/ (root)` folder, then save.
 6. GitHub Pages will publish the site at `https://YOUR-USERNAME.github.io/pinkhub/`.
+
+## Customization
+
+Panel height and scrollbar appearance can be adjusted directly in the <style> section of index.html.
 
 ## Important notes
 
