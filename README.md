@@ -7,7 +7,7 @@ LINK HUB is a static website hosted with GitHub Pages. It displays two independe
 - **My Websites** — personal websites and projects.
 - **Quick Links** — frequently used websites and resources.
 
-The interface features animated pink digital rain, responsive two-column layout on desktop, stacked modules on mobile, and searchable link lists. Panels remain stable as new links are added.
+The interface features animated pink digital rain, responsive two-column layout on desktop, stacked modules on mobile, and searchable link lists.
 
 ## How it works
 
@@ -68,6 +68,7 @@ Panel height and scrollbar appearance can be adjusted directly in the <style> se
 - Do not add passwords, private URLs, access tokens, personal information, or confidential links.
 - Only use `http://` or `https://` URLs.
 - Links are opened in a new browser tab.
+- Panels remain stable as new links are added.
 - The site reads files from the same repository; keep the `data/` folder and filenames unchanged unless you also update `index.html`.
 - GitHub Pages publishing and browser caching can cause a short delay before edits appear.
 
