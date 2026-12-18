@@ -40,13 +40,18 @@
     "description": "#tool"
   },
   {
-    "name": "Koyeb",
-    "url": "https://www.koyeb.com/",
+    "name": "Angular",
+    "url": "https://angular.dev/",
     "description": "#tool"
   },
   {
-    "name": "Koyeb",
-    "url": "https://www.koyeb.com/",
+    "name": "Express",
+    "url": "https://expressjs.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "Bootstrap",
+    "url": "https://getbootstrap.com/",
     "description": "#tool"
   },
   {
