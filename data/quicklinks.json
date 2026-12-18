@@ -92,17 +92,22 @@
   {
     "name": "Python Anywhere",
     "url": "https://www.pythonanywhere.com/",
-    "description": "Host, run, and code Python in the cloud! #code"
+    "description": "#hosting #cloud #PaaS"
   },
   {
     "name": "Tableau",
     "url": "https://www.tableau.com/",
-    "description": "#salesforce"
+    "description": "#salesforce #bi #data"
   },
   {
     "name": "Jira",
     "url": "https://www.atlassian.com/",
     "description": "#productivity"
+  },
+  {
+    "name": "Jenkins",
+    "url": "https://www.jenkins.io/",
+    "description": "#ci-cd"
   },
   {
     "name": "Cloudflare",
