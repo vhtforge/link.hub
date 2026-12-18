@@ -95,6 +95,52 @@
       display: block;
       margin: 4px 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Stable panels with independent scrolling */
+#websites-list,
+#quicklinks-list {
+  height: 320px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ff4fb8 #160b18;
+}
+
+/* Chrome, Edge and Safari */
+#websites-list::-webkit-scrollbar,
+#quicklinks-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+#websites-list::-webkit-scrollbar-track,
+#quicklinks-list::-webkit-scrollbar-track {
+  background: #160b18;
+  border-radius: 10px;
+}
+
+#websites-list::-webkit-scrollbar-thumb,
+#quicklinks-list::-webkit-scrollbar-thumb {
+  background: #ff4fb8;
+  border-radius: 10px;
+}
+
+#websites-list::-webkit-scrollbar-thumb:hover,
+#quicklinks-list::-webkit-scrollbar-thumb:hover {
+  background: #ff9bd8;
+}
+    
   </style>
 </head>
 <body>
