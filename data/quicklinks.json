@@ -22,7 +22,7 @@
   {
     "name": "FileZilla",
     "url": "https://filezilla-project.org/",
-    "description": "#tool"
+    "description": "#ftp"
   },
   {
     "name": "Programming Cheat Sheets",
@@ -67,7 +67,7 @@
   {
     "name": "Vercel",
     "url": "https://vercel.com/",
-    "description": "#tool"
+    "description": "#deploy #hosting"
   },
   {
     "name": "Koyeb",
