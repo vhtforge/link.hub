@@ -135,9 +135,9 @@
     "description": "#streaming"
   },
   {
-    "name": "LinkedIn",
-    "url": "https://www.linkedin.com/",
-    "description": "#professional network"
+    "name": "Mubi",
+    "url": "https://mubi.com/",
+    "description": "#streaming"
   },
   {
     "name": "Constancia de semanas cotizadas en el IMSS",
@@ -153,6 +153,26 @@
     "name": "Ferias Empleo MX",
     "url": "https://ferias.empleo.gob.mx/",
     "description": "#professional network"
+  },
+  {
+    "name": "American Airlines Loyalty",
+    "url": "https://www.aa.com/loyalty/login",
+    "description": "#rewards"
+  },
+  {
+    "name": "United Airlines MileagePlus",
+    "url": "https://www.united.com/en/us/fly/mileageplus.html",
+    "description": "#rewards"
+  },
+  {
+    "name": "Viva Aerobus",
+    "url": "https://www.vivaaerobus.com/",
+    "description": "#rewards"
+  },
+  {
+    "name": "Doters",
+    "url": "https://www.doters.com/",
+    "description": "#rewards"
   },
   {
     "name": "Aeroméxico Rewards",
