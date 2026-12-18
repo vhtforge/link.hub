@@ -62,6 +62,13 @@ pinkhub/
 
 Panel height and scrollbar appearance can be adjusted directly in the <style> section of index.html.
 
+## Favicon
+
+- Transparent background.
+- PNG format (favicon.png).
+- Configured directly in the HTML <head> section.
+- Displayed in browser tabs and bookmarks.
+
 ## Important notes
 
 - This is a fully public directory. Anyone can view the page and read both JSON files.
