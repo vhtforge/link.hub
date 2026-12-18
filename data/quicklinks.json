@@ -15,6 +15,51 @@
     "description": "#storage"
   },
   {
+    "name": "pgAdmin",
+    "url": "https://www.pgadmin.org/",
+    "description": "#db"
+  },
+  {
+    "name": "Supabase",
+    "url": "https://supabase.com/",
+    "description": "#tool #postgre"
+  },
+  {
+    "name": "Apache Netbeans",
+    "url": "https://netbeans.apache.org/",
+    "description": "#tool"
+  },
+  {
+    "name": "MySQL",
+    "url": "https://www.mysql.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "FlutterFlow Designer",
+    "url": "https://designer.flutterflow.io/",
+    "description": "#tool"
+  },
+  {
+    "name": "Koyeb",
+    "url": "https://www.koyeb.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "Koyeb",
+    "url": "https://www.koyeb.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "Vercel",
+    "url": "https://vercel.com/",
+    "description": "#tool"
+  },
+  {
+    "name": "Koyeb",
+    "url": "https://www.koyeb.com/",
+    "description": "#tool"
+  },
+  {
     "name": "EdX Certificates & Degrees",
     "url": "https://www.ionos.mx/",
     "description": "#learning"
