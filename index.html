@@ -191,7 +191,7 @@
 
         const icon = document.createElement("span");
         icon.className = "link-icon";
-        icon.textContent = type === "websites" ? "◎" : "↗";
+        icon.textContent = type === "websites" ? "◎" : "🔗";
         icon.setAttribute("aria-hidden", "true");
 
         const info = document.createElement("div");
@@ -217,7 +217,7 @@
         open.href = url;
         open.target = "_blank";
         open.rel = "noopener noreferrer";
-        open.textContent = "🔗";
+        open.textContent = "↗";
         open.setAttribute("aria-label", `Open ${item.name}`);
 
         row.append(icon, info, open);
