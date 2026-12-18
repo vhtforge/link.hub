@@ -20,6 +20,11 @@
     "description": "#db"
   },
   {
+    "name": "FileZilla",
+    "url": "https://filezilla-project.org/",
+    "description": "#tool"
+  },
+  {
     "name": "Supabase",
     "url": "https://supabase.com/",
     "description": "#tool #postgre"
