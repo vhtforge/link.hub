@@ -312,17 +312,17 @@
   {
     "name": "The Daily WTF",
     "url": "https://thedailywtf.com/",
-    "description": "#blog"
+    "description": "#blogs"
   },
   {
     "name": "Externals.io",
     "url": "https://externals.io/",
-    "description": "#blog #threads"
+    "description": "#blogs #threads"
   },
   {
     "name": "Joel on Software",
     "url": "https://www.joelonsoftware.com/",
-    "description": "#news"
+    "description": "#blogs"
   },
   {
     "name": "Martin Fowler Site",
@@ -337,6 +337,6 @@
   {
     "name": "Outlook Account Settings",
     "url": "https://account.microsoft.com/account?refd=login.live.com",
-    "description": "#tool"
+    "description": "#account #settings"
   }
 ]
