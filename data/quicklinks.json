@@ -185,11 +185,6 @@
     "description": "#cloud files"
   },
   {
-    "name": "Contacto Cédula Profesional",
-    "url": "https://contactocedula.sep.gob.mx/",
-    "description": "#trámites"
-  },
-  {
     "name": "Paramount Plus",
     "url": "https://www.paramountplus.com/",
     "description": "#streaming"
@@ -218,6 +213,11 @@
     "name": "Constancia de semanas cotizadas en el IMSS",
     "url": "hhttps://www.imss.gob.mx/tramites/imss02025a",
     "description": "#recursos"
+  },
+  {
+    "name": "Contacto Cédula Profesional",
+    "url": "https://contactocedula.sep.gob.mx/",
+    "description": "#trámites"
   },
   {
     "name": "Tenencia",
@@ -287,12 +287,22 @@
   {
     "name": "Understand Legacy Code",
     "url": "https://understandlegacycode.com/",
-    "description": "#article"
+    "description": "#articles"
   },
   {
     "name": "Basic Principles of Web Programming",
     "url": "https://phpdelusions.net/basic_principles_of_web_programming",
-    "description": "#guide"
+    "description": "#guides"
+  },
+  {
+    "name": "The Daily WTF",
+    "url": "https://thedailywtf.com/",
+    "description": "#news #magazines"
+  },
+  {
+    "name": "Externals.io",
+    "url": "https://externals.io/",
+    "description": "#blogs #threads"
   },
   {
     "name": "Joel on Software",
@@ -300,8 +310,13 @@
     "description": "#news"
   },
   {
+    "name": "Martin Fowler Site",
+    "url": "https://martinfowler.com/",
+    "description": "#articles"
+  },
+  {
     "name": "Internet Archive",
     "url": "https://archive.org/",
-    "description": "Repository"
+    "description": "Repositories"
   }
 ]
