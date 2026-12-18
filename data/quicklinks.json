@@ -52,17 +52,17 @@
   {
     "name": "Angular",
     "url": "https://angular.dev/",
-    "description": "#tool"
+    "description": "#frontend #framework "
   },
   {
     "name": "Express",
     "url": "https://expressjs.com/",
-    "description": "#tool"
+    "description": "#backend #api"
   },
   {
     "name": "Bootstrap",
     "url": "https://getbootstrap.com/",
-    "description": "#tool"
+    "description": "#ui #css"
   },
   {
     "name": "Vercel",
@@ -72,7 +72,7 @@
   {
     "name": "Koyeb",
     "url": "https://www.koyeb.com/",
-    "description": "#tool"
+    "description": "#deploy #cloud"
   },
   {
     "name": "Miro",
