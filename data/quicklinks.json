@@ -65,6 +65,26 @@
     "description": "#tool"
   },
   {
+    "name": "Miro",
+    "url": "https://miro.com/en/login/",
+    "description": "#design #SaaS #visual collaboration"
+  },
+  {
+    "name": "Mermaid",
+    "url": "https://mermaid.ai/",
+    "description": "#design"
+  },
+  {
+    "name": "Draw,io",
+    "url": "https://www.drawio.com/",
+    "description": "#design"
+  },
+  {
+    "name": "Python Anywhere",
+    "url": "https://www.pythonanywhere.com/",
+    "description": "Host, run, and code Python in the cloud! #code"
+  },
+  {
     "name": "EdX Certificates & Degrees",
     "url": "https://www.ionos.mx/",
     "description": "#learning"
@@ -130,11 +150,6 @@
     "description": "#cloud files"
   },
   {
-    "name": "Python Anywhere",
-    "url": "https://www.pythonanywhere.com/",
-    "description": "Host, run, and code Python in the cloud! #code"
-  },
-  {
     "name": "Contacto Cédula Profesional",
     "url": "https://contactocedula.sep.gob.mx/",
     "description": "#trámites"
@@ -153,16 +168,6 @@
     "name": "Non-Immigrant Visa",
     "url": "https://ceac.state.gov/ceac/",
     "description": "Welcome to the Consular Electronic Application Center! #trámites"
-  },
-  {
-    "name": "Miro",
-    "url": "https://miro.com/en/login/",
-    "description": "#design #SaaS #visual collaboration"
-  },
-  {
-    "name": "Mermaid",
-    "url": "https://mermaid.ai/",
-    "description": "#design"
   },
   {
     "name": "Paramount Plus",
