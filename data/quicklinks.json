@@ -157,17 +157,17 @@
   {
     "name": "American Airlines Loyalty",
     "url": "https://www.aa.com/loyalty/login",
-    "description": "#rewards"
+    "description": "#rewards #airline"
   },
   {
     "name": "United Airlines MileagePlus",
     "url": "https://www.united.com/en/us/fly/mileageplus.html",
-    "description": "#rewards"
+    "description": "#rewards #airline"
   },
   {
     "name": "Viva Aerobus",
     "url": "https://www.vivaaerobus.com/",
-    "description": "#rewards"
+    "description": "#airline"
   },
   {
     "name": "Doters",
@@ -177,17 +177,17 @@
   {
     "name": "Aeroméxico Rewards",
     "url": "https://member.aeromexicorewards.com/login/auth",
-    "description": "#rewards"
+    "description": "#rewards #airline"
   },
   {
     "name": "ETN",
     "url": "https://etn.com.mx/",
-    "description": "#rewards"
+    "description": "#bus line"
   },
   {
     "name": "Amtrak",
     "url": "https://www.amtrak.com/guestrewards/ways-to-redeem",
-    "description": "#rewards"
+    "description": "#rewards #train line"
   },
   {
     "name": "Tork Job Finder",
