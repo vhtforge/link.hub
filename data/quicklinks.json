@@ -37,17 +37,17 @@
   {
     "name": "Apache Netbeans",
     "url": "https://netbeans.apache.org/",
-    "description": "#tool"
+    "description": "#dev #ide #java"
   },
   {
     "name": "MySQL",
     "url": "https://www.mysql.com/",
-    "description": "#tool"
+    "description": "#db"
   },
   {
     "name": "FlutterFlow Designer",
     "url": "https://designer.flutterflow.io/",
-    "description": "#tool"
+    "description": "#dev #nocode #mobile "
   },
   {
     "name": "Angular",
@@ -102,7 +102,7 @@
   {
     "name": "Jira",
     "url": "https://www.atlassian.com/",
-    "description": "#productivity"
+    "description": "#dev #pm #tasks"
   },
   {
     "name": "Jenkins",
@@ -112,17 +112,17 @@
   {
     "name": "Cloudflare",
     "url": "https://www.cloudflare.com/",
-    "description": "#tool"
+    "description": "#cdn #dns #security"
   },
   {
     "name": "WordPress",
     "url": "https://wordpress.com/",
-    "description": "#tool"
+    "description": "#dev #cms #web"
   },
   {
     "name": "TalentLMS",
     "url": "https://www.talentlms.com/",
-    "description": "#tool"
+    "description": "#lms #training"
   },
   {
     "name": "EdX Certificates & Degrees",
@@ -152,42 +152,42 @@
   {
     "name": "Google Drive",
     "url": "https://drive.google.com/",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "Claro Drive",
     "url": "https://www.clarodrive.com/login/mexico",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "Correo Telmex",
     "url": "https://micorreo.telmex.com/#/login",
-    "description": "#cloud files"
+    "description": "#email"
   },
   {
     "name": "Dropbox",
     "url": "https://www.dropbox.com/",
-    "description": "#cloud files"
+    "description": "##storage #cloud"
   },
   {
     "name": "Proton Drive",
     "url": "https://proton.me/drive",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "Cloud Storage on AWS",
     "url": "https://aws.amazon.com/free/",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "Apple iCloud Drive",
     "url": "https://www.apple.com/icloud/",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "One Drive",
     "url": "https://onedrive.live.com/login",
-    "description": "#cloud files"
+    "description": "#storage #cloud"
   },
   {
     "name": "Paramount Plus",
@@ -227,7 +227,7 @@
   {
     "name": "Tenencia",
     "url": "https://finanzas.tamaulipas.gob.mx/pago-de-contribuciones/control-vehicular/iniciar-tramite.php",
-    "description": "#pagos"
+    "description": "#payments"
   },
   {
     "name": "Immigrant Visa",
@@ -237,7 +237,7 @@
   {
     "name": "Non-Immigrant Visa",
     "url": "https://ceac.state.gov/ceac/",
-    "description": "Welcome to the Consular Electronic Application Center! #trámites"
+    "description": "#trámites"
   },
   {
     "name": "SAT",
@@ -247,7 +247,7 @@
   {
     "name": "Ferias Empleo MX",
     "url": "https://ferias.empleo.gob.mx/",
-    "description": "#professional network"
+    "description": "#jobs"
   },
   {
     "name": "Torc Job Finder",
@@ -257,17 +257,17 @@
   {
     "name": "American Airlines Loyalty",
     "url": "https://www.aa.com/loyalty/login",
-    "description": "#rewards #airline"
+    "description": "#travel #rewards #airlines"
   },
   {
     "name": "United Airlines MileagePlus",
     "url": "https://www.united.com/en/us/fly/mileageplus.html",
-    "description": "#rewards #airline"
+    "description": "#travel #rewards #airlines"
   },
   {
     "name": "Viva Aerobus",
     "url": "https://www.vivaaerobus.com/",
-    "description": "#airline"
+    "description": "#travel #airlines"
   },
   {
     "name": "Doters",
@@ -277,17 +277,17 @@
   {
     "name": "Aeroméxico Rewards",
     "url": "https://member.aeromexicorewards.com/login/auth",
-    "description": "#rewards #airline"
+    "description": "#travel #rewards #airlines"
   },
   {
     "name": "ETN",
     "url": "https://etn.com.mx/",
-    "description": "#bus line"
+    "description": "#bus #tickets #bookings"
   },
   {
     "name": "Amtrak",
     "url": "https://www.amtrak.com/guestrewards/ways-to-redeem",
-    "description": "#rewards #train line"
+    "description": "#travel #trains #rewards"
   },
   {
     "name": "iPark",
@@ -312,12 +312,12 @@
   {
     "name": "The Daily WTF",
     "url": "https://thedailywtf.com/",
-    "description": "#news #magazines"
+    "description": "#blog"
   },
   {
     "name": "Externals.io",
     "url": "https://externals.io/",
-    "description": "#blogs #threads"
+    "description": "#blog #threads"
   },
   {
     "name": "Joel on Software",
