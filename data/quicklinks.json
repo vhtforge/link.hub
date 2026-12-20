@@ -300,6 +300,21 @@
     "description": "#music #concerts"
   },
   {
+    "name": "Unsplash",
+    "url": "https://unsplash.com/?utm_source=chatgpt.com",
+    "description": "#photos #free"
+  },
+  {
+    "name": "Pexels",
+    "url": "https://www.pexels.com/?utm_source=chatgpt.com",
+    "description": "#photos #free"
+  },
+  {
+    "name": "Pixabay",
+    "url": "https://pixabay.com/?utm_source=chatgpt.com",
+    "description": "#photos #free"
+  },
+  {
     "name": "Understand Legacy Code",
     "url": "https://understandlegacycode.com/",
     "description": "#articles"
@@ -332,7 +347,7 @@
   {
     "name": "Internet Archive",
     "url": "https://archive.org/",
-    "description": "#Repositories"
+    "description": "#repositories"
   },
   {
     "name": "Outlook Account Settings",
