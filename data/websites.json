@@ -11,7 +11,7 @@
   },
   {
     "name": "My Falsh CV",
-    "url": "https://vhtforge.github.io/flashcv/",
+    "url": "https://vhtforge.github.io/cvflash/",
     "description": "Old Flash Dreamweaver Site"
   },
   {
@@ -20,9 +20,14 @@
     "description": "Tu espacio para descansar en viajes para trámites o negocios"
   },
   {
-    "name": "ACV Site",
-    "url": "https://vhtforge.github.io/acvsite/",
-    "description": "Old School HTML & ASP.Net Site"
+    "name": "Norte Bravo",
+    "url": "https://vhtforge.github.io/nortebravo/",
+    "description": "Steakhouse Design"
+  },
+  {
+    "name": "My Fotolog",
+    "url": "https://vhtforge.github.io/fotolog",
+    "description": "Site with a nostalgic feeling of classic photo blogs"
   },
   {
     "name": "Software-Shop",
@@ -30,9 +35,9 @@
     "description": "Old Dreamweaver e-Shop"
   },
   {
-    "name": "Norte Bravo",
-    "url": "https://vhtforge.github.io/nortebravo/",
-    "description": "Steakhouse Design"
+    "name": "ACV Site",
+    "url": "https://vhtforge.github.io/acvsite/",
+    "description": "Old School HTML & ASP.Net Site"
   },
   {
     "name": "Free Web Hosting",
