@@ -15,19 +15,29 @@
     "description": "Personal Blog"
   },
   {
+    "name": "Fotolog+",
+    "url": "https://vhtforge.github.io/fotolog.me",
+    "description": "Site with a nostalgic feeling of classic photo blogs"
+  },
+  {
+    "name": "Portfolio+",
+    "url": "https://vhtforge.github.io/portfolio.me",
+    "description": "Site with a nostalgic feeling of classic photo blogs"
+  },
+  {
     "name": "Stay+",
     "url": "https://vhtforge.github.io/stay.me/",
     "description": "Apartment Rental Landing Page"
   },
   {
+    "name": "Clash@hadron.lab",
+    "url": "https://vhtforge.github.io/clashathadron.lab",
+    "description": "IT Consulting Site"
+  },
+  {
     "name": "Steakhouse Norte Bravo",
     "url": "https://vhtforge.github.io/nortebravo/",
     "description": "Steakhouse Design"
-  },
-  {
-    "name": "Fotolog+",
-    "url": "https://vhtforge.github.io/fotolog.me",
-    "description": "Site with a nostalgic feeling of classic photo blogs"
   },
   {
     "name": "Dreamweaver e-Shop",
