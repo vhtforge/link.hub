@@ -5,12 +5,12 @@
     "description": "Digital Knowledge Archive"
   },
   {
-    "name": "My CV",
+    "name": "CV+",
     "url": "https://vhtforge.github.io/cv/",
     "description": "Perfil Profesional"
   },
   {
-    "name": "My Falsh CV",
+    "name": "Blogspot+",
     "url": "https://vhtforge.github.io/cvflash/",
     "description": "Old Flash Dreamweaver Site"
   },
@@ -20,17 +20,17 @@
     "description": "Tu espacio para descansar en viajes para trámites o negocios"
   },
   {
-    "name": "Norte Bravo",
+    "name": "Steakhouse Norte Bravo",
     "url": "https://vhtforge.github.io/nortebravo/",
     "description": "Steakhouse Design"
   },
   {
-    "name": "My Fotolog",
+    "name": "Fotolog+",
     "url": "https://vhtforge.github.io/fotolog",
     "description": "Site with a nostalgic feeling of classic photo blogs"
   },
   {
-    "name": "Software-Shop",
+    "name": "Macromedia e-Shop",
     "url": "https://vhtforge.github.io/eshop/",
     "description": "Old Dreamweaver e-Shop"
   },
@@ -40,8 +40,8 @@
     "description": "Old School HTML & ASP.Net Site"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "Free Site 4 Over 20 Years @freeservers.com"
+    "name": "Macromedia Flash CV",
+    "url": "https://vhtforge.github.io/cvflash/",
+    "description": "Old Flash Dreamweaver Site"
   }
 ]
