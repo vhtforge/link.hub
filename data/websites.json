@@ -5,7 +5,7 @@
     "description": "Digital Knowledge Archive"
   },
   {
-    "name": "CV.me",
+    "name": "CV+",
     "url": "https://vhtforge.github.io/cv/",
     "description": "Perfil Profesional"
   },
@@ -15,7 +15,7 @@
     "description": "Personal Blog"
   },
   {
-    "name": "Stay.me",
+    "name": "Stay+",
     "url": "https://vhtforge.github.io/istay/",
     "description": "Apartment rental landing page"
   },
@@ -40,7 +40,7 @@
     "description": "HTML & ASP.Net Site"
   },
   {
-    "name": "Macromedia Flash CV",
+    "name": "Macromedia Flash Resume",
     "url": "https://vhtforge.github.io/cvflash/",
     "description": "20+ Years Old Site"
   }
