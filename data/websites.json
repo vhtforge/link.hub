@@ -38,7 +38,12 @@
     "name": "Steakhouse Norte Bravo",
     "url": "https://vhtforge.github.io/nortebravo/",
     "description": "Steakhouse Design"
-  },
+  ,
+  {
+    "name": "Radar+",
+    "url": "https://vhtforge.github.io/radar.ops",
+    "description": "Live Network Radar"
+  }
   {
     "name": "Dreamweaver e-Shop",
     "url": "https://vhtforge.github.io/eshop/",
