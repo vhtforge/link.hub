@@ -30,18 +30,18 @@
     "description": "Site with a nostalgic feeling of classic photo blogs"
   },
   {
-    "name": "Macromedia e-Shop",
+    "name": "Dreamweaver e-Shop",
     "url": "https://vhtforge.github.io/eshop/",
-    "description": "Old Dreamweaver e-Shop"
+    "description": "2000s e-Commerce Site"
   },
   {
-    "name": "ACV Site",
+    "name": "Dreamweaver School Site",
     "url": "https://vhtforge.github.io/acvsite/",
-    "description": "Old School HTML & ASP.Net Site"
+    "description": "HTML & ASP.Net Site"
   },
   {
     "name": "Macromedia Flash CV",
     "url": "https://vhtforge.github.io/cvflash/",
-    "description": "Old Flash Dreamweaver Site"
+    "description": "20+ Years Old Site"
   }
 ]
