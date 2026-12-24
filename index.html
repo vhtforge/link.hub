@@ -319,31 +319,25 @@
   </script>
 
 
-  <!-- Cloudflare KV: Global visitor tracking -->
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // 1. Apuntamos directamente a tu Worker con un nombre fijo para todo el blog
-      const urlWorker = "https://visitas.vhtforge.workers.dev/?site=vhtforge";
-      const claveSesion = "visita_registrada_vhtforge";
+<!-- Cloudflare KV: Global visitor tracking (FETCH/GET) -->
+<p>Visitas totales: <span id="contador-visitas">Cargando...</span></p>
 
-      // 2. Evitamos sumar al recargar (F5): si ya entró en esta pestaña usa GET, si es nuevo usa POST
-      const metodo = sessionStorage.getItem(claveSesion) ? "GET" : "POST";
-
-      fetch(urlWorker, { method: metodo })
-        .then(res => res.json())
-        .then(data => {
-          if (metodo === "POST") {
-            sessionStorage.setItem(claveSesion, "true");
-          }
-          // 3. Si el usuario está en la página, mostramos el total
-          const contadorEl = document.getElementById("contador-visitas");
-          if (contadorEl) {
-            contadorEl.innerText = data.views;
-          }
-        })
-        .catch(err => console.error("Error en contador:", err));
-    });
-  </script>
+<!-- Script de solo lectura (GET) -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const urlWorker = "https://visitas.vhtforge.workers.dev/?site=vhtforge";
+    fetch(urlWorker)
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("contador-visitas").innerText = data.views;
+      })
+      .catch(err => {
+        console.error("Error al leer visitas:", err);
+        document.getElementById("contador-visitas").innerText = "Error";
+      });
+  });
+</script>
+  
 
 
   
