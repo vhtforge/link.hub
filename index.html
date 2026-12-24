@@ -322,7 +322,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const claveSesion = "visita_registrada_vhtforge";
     if (sessionStorage.getItem(claveSesion)) return;
-    const urlWorker = "https://workers.dev";
+    const urlWorker = "https://visitas.vhtforge.workers.dev/?site=vhtforge";
     fetch(urlWorker, { method: "POST" })
       .then(res => {
         if (res.ok) {
