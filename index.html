@@ -319,22 +319,19 @@
   </script>
 
 
-<!-- Cloudflare KV: Global visitor tracking (FETCH/GET) -->
-<p>Visitas totales: <span id="contador-visitas">Cargando...</span></p>
-
-<!-- Script de solo lectura (GET) -->
+<!-- Cloudflare KV: Global visitor tracking (Write only script: POST) -->
 <script>
   document.addEventListener("DOMContentLoaded", () => {
-    const urlWorker = "https://visitas.vhtforge.workers.dev/?site=vhtforge";
-    fetch(urlWorker)
-      .then(res => res.json())
-      .then(data => {
-        document.getElementById("contador-visitas").innerText = data.views;
+    const claveSesion = "visita_registrada_vhtforge";
+    if (sessionStorage.getItem(claveSesion)) return;
+    const urlWorker = "https://workers.dev";
+    fetch(urlWorker, { method: "POST" })
+      .then(res => {
+        if (res.ok) {
+          sessionStorage.setItem(claveSesion, "true");
+        }
       })
-      .catch(err => {
-        console.error("Error al leer visitas:", err);
-        document.getElementById("contador-visitas").innerText = "Error";
-      });
+      .catch(err => console.error("Error en contador:", err));
   });
 </script>
   
