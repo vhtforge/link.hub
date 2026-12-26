@@ -365,11 +365,6 @@
     "description": "#repositories"
   },
   {
-    "name": "Outlook Account Settings",
-    "url": "https://account.microsoft.com/account?refd=login.live.com",
-    "description": "#account #settings"
-  },
-  {
     "name": "Docker",
     "url": "https://www.docker.com",
     "description": "#containers"
@@ -411,58 +406,53 @@
   },
   {
     "name": "NMAP",
-    "url": "http://www.nmap.org",
+    "url": "https://www.nmap.org",
     "description": "#net #scan"
   },
   {
     "name": "MX Tool Box",
-    "url": "http://www.mxtoolbox.com",
+    "url": "https://www.mxtoolbox.com",
     "description": "#dns #mail"
   },
   {
     "name": "BGP",
-    "url": "http://www.bgp.he.net",
+    "url": "https://www.bgp.he.net",
     "description": "#bgp #routes"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Grafana",
+    "url": "https://www.grafana.com",
+    "description": "#dashboards"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Prometheus",
+    "url": "http://www.prometheus.io",
+    "description": "#metrics"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Open Telemetry",
+    "url": "http://www.opentelemetry.io",
+    "description": "#telemetry"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Zabbix",
+    "url": "http://www.zabbix",
+    "description": "#monitor"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Status Page",
+    "url": "http://www.statuspage.io",
+    "description": "#incidents"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "People Cert",
+    "url": "http://www.peoplecert.org",
+    "description": "#itil"
   },
   {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
-  },
-  {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
+    "name": "Outlook Account Settings",
+    "url": "https://account.microsoft.com/account?refd=login.live.com",
+    "description": "#account #settings"
   },
   {
     "name": "Free Web Hosting",
