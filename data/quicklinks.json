@@ -392,7 +392,7 @@
   {
     "name": "MAN7",
     "url": "https://www.man7.org",
-    "description": "#man #pages"
+    "description": "#man #pages #articles"
   },
   {
     "name": "Server Fault",
@@ -402,7 +402,7 @@
   {
     "name": "Wireshark",
     "url": "https://www.wireshark.org",
-    "description": "#packet #view"
+    "description": "#packet #view #network #traffic"
   },
   {
     "name": "NMAP",
@@ -426,27 +426,27 @@
   },
   {
     "name": "Prometheus",
-    "url": "http://www.prometheus.io",
+    "url": "https://www.prometheus.io",
     "description": "#metrics"
   },
   {
     "name": "Open Telemetry",
-    "url": "http://www.opentelemetry.io",
+    "url": "https://www.opentelemetry.io",
     "description": "#telemetry"
   },
   {
     "name": "Zabbix",
-    "url": "http://www.zabbix",
+    "url": "https://www.zabbix",
     "description": "#monitor"
   },
   {
     "name": "Status Page",
-    "url": "http://www.statuspage.io",
+    "url": "https://www.statuspage.io",
     "description": "#incidents"
   },
   {
     "name": "People Cert",
-    "url": "http://www.peoplecert.org",
+    "url": "https://www.peoplecert.org",
     "description": "#itil"
   },
   {
@@ -456,7 +456,7 @@
   },
   {
     "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
+    "url": "https://antoniocasovesp.8m.net/index.html",
     "description": "#freeservers.com #hosting #acv"
   }
 ]
