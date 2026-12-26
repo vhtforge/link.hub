@@ -5,6 +5,11 @@
     "description": "#tools #network"
   },
   {
+    "name": "Speed Cloudflare",
+    "url": "https://speed.cloudflare.com",
+    "description": "#network #quality"
+  },
+  {
     "name": "JSON Validator",
     "url": "https://jsonlint.com/",
     "description": "#tools"
@@ -23,6 +28,11 @@
     "name": "FileZilla",
     "url": "https://filezilla-project.org/",
     "description": "#ftp"
+  },
+  {
+    "name": "GitHub",
+    "url": "https://www.github.com",
+    "description": "#git #repos"
   },
   {
     "name": "Programming Cheat Sheets",
@@ -353,6 +363,106 @@
     "name": "Outlook Account Settings",
     "url": "https://account.microsoft.com/account?refd=login.live.com",
     "description": "#account #settings"
+  },
+  {
+    "name": "Docker",
+    "url": "https://www.docker.com",
+    "description": "#containers"
+  },
+  {
+    "name": "Kubernetes",
+    "url": "https://www.kubernetes.io",
+    "description": "#k8s #ops"
+  },
+  {
+    "name": "Terraform",
+    "url": "https://www.terraform.io",
+    "description": "#IaC"
+  },
+  {
+    "name": "Ansible",
+    "url": "https://www.ansible.com",
+    "description": "#automation"
+  },
+  {
+    "name": "Archlinux",
+    "url": "https://wiki.archlinux.org",
+    "description": "#linux #wiki"
+  },
+  {
+    "name": "MAN7",
+    "url": "https://www.man7.org",
+    "description": "#man #pages"
+  },
+  {
+    "name": "Server Fault",
+    "url": "https://www.serverfault.com",
+    "description": "#admin #Q&A"
+  },
+  {
+    "name": "Wireshark",
+    "url": "https://www.wireshark.org",
+    "description": "#packet #view"
+  },
+  {
+    "name": "NMAP",
+    "url": "http://www.nmap.org",
+    "description": "#net #scan"
+  },
+  {
+    "name": "MX Tool Box",
+    "url": "http://www.mxtoolbox.com",
+    "description": "#dns #mail"
+  },
+  {
+    "name": "BGP",
+    "url": "http://www.bgp.he.net",
+    "description": "#bgp #routes"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
+  },
+  {
+    "name": "Free Web Hosting",
+    "url": "http://antoniocasovesp.8m.net/index.html",
+    "description": "#freeservers.com #hosting #acv"
   },
   {
     "name": "Free Web Hosting",
