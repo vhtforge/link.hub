@@ -422,12 +422,12 @@
   {
     "name": "Grafana",
     "url": "https://www.grafana.com",
-    "description": "#dashboards"
+    "description": "#dashboards #alerts"
   },
   {
     "name": "Prometheus",
     "url": "https://www.prometheus.io",
-    "description": "#metrics"
+    "description": "#metrics #monitoring"
   },
   {
     "name": "Open Telemetry",
@@ -436,7 +436,7 @@
   },
   {
     "name": "Zabbix",
-    "url": "https://www.zabbix",
+    "url": "https://www.zabbix.com",
     "description": "#monitor"
   },
   {
