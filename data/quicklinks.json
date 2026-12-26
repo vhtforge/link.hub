@@ -10,6 +10,11 @@
     "description": "#network #quality"
   },
   {
+    "name": "DNS Checker",
+    "url": "http://www.dnschecker.org",
+    "description": "#dns #checker"
+  },
+  {
     "name": "JSON Validator",
     "url": "https://jsonlint.com/",
     "description": "#tools"
@@ -418,11 +423,6 @@
     "name": "BGP",
     "url": "http://www.bgp.he.net",
     "description": "#bgp #routes"
-  },
-  {
-    "name": "Free Web Hosting",
-    "url": "http://antoniocasovesp.8m.net/index.html",
-    "description": "#freeservers.com #hosting #acv"
   },
   {
     "name": "Free Web Hosting",
